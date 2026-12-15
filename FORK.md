@@ -11,6 +11,7 @@ Nothing upstream is edited. The fork only adds files:
 | `src/http.ts` | Streamable HTTP entry (`node dist/http.js`). Sign-in is handled by the Ratcliff Health server. |
 | `src/http-tools.ts` | The tools the HTTP entry serves: every module, minus the calendar tools (`BLOCKED_TOOLS`). |
 | `tests/http.test.ts`, `tests/http-tools.test.ts` | Tests for both, keeping upstream's 100% coverage bar. |
+| `src/fork-alarms.ts`, `tests/fork-alarms.test.ts` | Alarm tools for the Buddy devices (list, create, update, delete). Upstream lists alarms as gated because they 422 on non-Buddy frames; the paths come from joshuaswarren/pyskylight. |
 | `Dockerfile`, `.dockerignore`, `FORK.md` | Hosting. |
 
 The upstream stdio entry (`src/index.ts`) still has every tool. It just isn't what runs.

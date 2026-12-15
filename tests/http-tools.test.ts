@@ -44,6 +44,10 @@ describe('HTTP_TOOL_REGISTRARS', () => {
       'skylight_generate_meal_plan',
       'skylight_upload_photo',
       'skylight_healthcheck',
+      'skylight_list_alarms',
+      'skylight_create_alarm',
+      'skylight_update_alarm',
+      'skylight_delete_alarm',
     ]) {
       expect(served).toContain(name);
     }

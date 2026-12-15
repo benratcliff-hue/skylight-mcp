@@ -27,6 +27,7 @@ import { registerAiTools } from './tools/ai.js';
 import { registerPhotoTools } from './tools/photos.js';
 import { registerHealthcheckTools } from './tools/health.js';
 import { registerLoginTools } from './tools/login.js';
+import { registerAlarmTools } from './fork-alarms.js';
 
 type GetClient = () => Promise<SkylightClient>;
 
@@ -102,4 +103,5 @@ export const HTTP_TOOL_REGISTRARS: ToolRegistrar<GetClient>[] = [
   registerPhotoTools,
   registerHealthcheckTools,
   registerLoginTools,
+  registerAlarmTools, // fork-only: src/fork-alarms.ts
 ].map((r) => withoutTools<GetClient>(r));
